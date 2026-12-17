@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "1.0.3",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.2/ListenPay-1.0.3.apk",
-  "sha256": "PASTE_THE_64_CHARACTER_VALUE_HERE",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.3/ListenPay-1.0.3.apk",
+  "sha256": "17D08CEA95DE3A138028DF703A9F979B66BF3DE4D8EC35AC7F78AFE60144364D",
   "notes": "Smoother animations and bug fixes"
 }

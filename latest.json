@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.6/ListenPay-1.0.6.apk",
-  "sha256": "3e18fe449a456325ba4f2f8c7a0910cf5e2a58d15ba08448b5a6f7cd4ce50ec8",
-  "notes": "Smoother animations, new themes, and bug fixes"
+  "versionCode": 7,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.7/ListenPay-1.0.7.apk",
+  "sha256": "2a95ba83ec000532a2a8e999a949c3a7794394dec9e808e2864eaf66bcb569e8",
+  "notes": "Theme Colors Updated"
 }

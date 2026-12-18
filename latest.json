@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.8/ListenPay-1.0.8.apk",
-  "sha256": "f53b35224438fbd8548bf25a738e5e4060170e5d8a5ae35da6c79ca63195eb1b",
+  "versionCode": 9,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.9/ListenPay-1.0.9.apk",
+  "sha256": "df05a1187322dc02f2ee9d5b126b8e9b95b66ce090c481ad7febbe15e59e0fe6",
   "notes": "System Update"
 }

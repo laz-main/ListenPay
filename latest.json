@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.9/ListenPay-1.0.9.apk",
-  "sha256": "df05a1187322dc02f2ee9d5b126b8e9b95b66ce090c481ad7febbe15e59e0fe6",
-  "notes": "System Update"
+  "versionCode": 10,
+  "versionName": "1.1.9",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.1.9/ListenPay-1.1.9.apk",
+  "sha256": "20d6953cd30304024843733fef7a5a11ea804fe1d2a7484933fe3048ce18e031",
+  "notes": "Minor Changes, Version Updated (Previous Features)"
 }

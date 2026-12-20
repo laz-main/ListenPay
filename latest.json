@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.10",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.2.10/ListenPay-1.2.10.apk",
-  "sha256": "12a2400e1fe3e14cd55607c04cad1d3de855ba7ba392c699b1d04f29e70b29b1",
-  "notes": "New Features Added + (Bug Fix)"
+  "versionCode": 13,
+  "versionName": "1.2.11",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.2.11/ListenPay-1.2.11.apk",
+  "sha256": "87f2379d05dce1825364c54bccd491916c37b8bc5b5396f8a7dac6bd45b87712",
+  "notes": "App Lock Bug Fix"
 }

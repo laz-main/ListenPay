@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.4.3",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.4.3/ListenPay-1.4.3.apk",
-  "sha256": "060f4835ac4254d54e2bbd756c29e5c41bb98a59bb4fbefda327bc3eb900e6ac",
+  "versionCode": 19,
+  "versionName": "1.4.4",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.4.4/ListenPay-1.4.4.apk",
+  "sha256": "3f31c77f8b2b99c744ab408eb4220c5015469c6cd682d17db5d1acf8d676111c",
   "notes": "Auto-Read Fix"
 }

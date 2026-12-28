@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.5.0",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.5.0/ListenPay-1.5.0.apk",
-  "sha256": "34e9aa319d6a12e5ccc239350a4727e339e2cb19877ef74d9fdcb0a8b0dbd553",
-  "notes": "NEW Auto Backup "
+  "versionCode": 21,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.6.0/ListenPay-1.6.0.apk",
+  "sha256": "e7669262274098f22ca6556e85ac754144cd9b2a0973e904c4e5ed8921414f63",
+  "notes": "Edit Activities Date New Feature"
 }

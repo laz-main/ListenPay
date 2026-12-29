@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.6.0/ListenPay-1.6.0.apk",
-  "sha256": "e7669262274098f22ca6556e85ac754144cd9b2a0973e904c4e5ed8921414f63",
-  "notes": "Edit Activities Date New Feature"
+  "versionCode": 22,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.6.1/ListenPay-1.6.1.apk",
+  "sha256": "6383ac283c8baddfb2eb8057041efe6014f61d10ba6aa685a74dadf851753a45",
+  "notes": "Fix Auto-Read"
 }
